@@ -1,4 +1,4 @@
-# interactive NLP-based AI
+# Interactive NLP-based AI
 
 
 StarDine Station is an intelligent conversational restaurant assistant developed in Python where the system combines Natural Language Processing (NLP), machine learning-based intent classification, information retrieval, and transaction management to provide a human-like restaurant booking experience.
