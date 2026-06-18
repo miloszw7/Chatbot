@@ -1,0 +1,86 @@
+{
+  "BK-0001": {
+    "booking_id": "BK-0001",
+    "name": "Milosz",
+    "timeslot": "08/11/2025 19:00",
+    "party_size": 5,
+    "phone": "no",
+    "special_requests": "no",
+    "status": "cancelled",
+    "created_at": "2025-11-07T14:02:43.894033",
+    "cancelled_at": "2025-11-07T14:03:09.743901"
+  },
+  "BK-0002": {
+    "booking_id": "BK-0002",
+    "name": "Milosz",
+    "timeslot": "30/11/2025 15:00",
+    "party_size": 2,
+    "phone": "13543573567",
+    "special_requests": "no nuts",
+    "status": "active",
+    "created_at": "2025-11-30T17:38:53.960244"
+  },
+  "BK-0003": {
+    "booking_id": "BK-0003",
+    "name": "Gleep Gleep",
+    "timeslot": "02/12/2025 12:30",
+    "party_size": 5,
+    "phone": "2456254",
+    "special_requests": "no aliens",
+    "status": "cancelled",
+    "created_at": "2025-12-01T01:22:14.708348",
+    "cancelled_at": "2025-12-01T01:22:48.995518"
+  },
+  "BK-0004": {
+    "booking_id": "BK-0004",
+    "name": "Gleep Gleep",
+    "timeslot": "09/12/2025 21:00",
+    "party_size": 3,
+    "phone": "0436256",
+    "special_requests": "no",
+    "status": "active",
+    "created_at": "2025-12-09T14:27:06.727737"
+  },
+  "BK-0005": {
+    "booking_id": "BK-0005",
+    "name": "Gleep Gleep",
+    "timeslot": "09/12/2025 13:00",
+    "party_size": 4,
+    "phone": "547",
+    "special_requests": null,
+    "status": "active",
+    "created_at": "2025-12-09T15:17:21.026775"
+  },
+  "BK-0006": {
+    "booking_id": "BK-0006",
+    "name": "Alex",
+    "timeslot": "10/12/2025 15:00",
+    "party_size": 4,
+    "phone": "43647",
+    "special_requests": "nuts allergy",
+    "status": "active",
+    "created_at": "2025-12-10T13:43:07.840322"
+  },
+  "BK-0007": {
+    "booking_id": "BK-0007",
+    "name": "Alex",
+    "timeslot": "11/12/2025 15:00",
+    "party_size": 3,
+    "phone": null,
+    "special_requests": null,
+    "status": "cancelled",
+    "created_at": "2025-12-10T13:49:19.768779",
+    "cancelled_at": "2025-12-10T13:50:14.802915"
+  },
+  "BK-0008": {
+    "booking_id": "BK-0008",
+    "name": "Alex",
+    "timeslot": "10/12/2025 15:00",
+    "party_size": 3,
+    "phone": null,
+    "special_requests": null,
+    "status": "cancelled",
+    "created_at": "2025-12-10T13:58:23.334870",
+    "cancelled_at": "2025-12-10T13:59:31.651718"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "BK-0001": {
+    "booking_id": "BK-0001",
+    "name": "Milosz",
+    "timeslot": "21/06/2026 15:00",
+    "party_size": 2,
+    "phone": "ship",
+    "special_requests": null,
+    "status": "active",
+    "created_at": "2026-06-18T20:03:22.382183",
+    "modified_at": "2026-06-18T20:08:11.509814"
+  }
+}
