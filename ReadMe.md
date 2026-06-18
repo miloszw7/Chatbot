@@ -14,6 +14,8 @@ this chatbot is designed to assist customers with restaurant-related interaction
 
 The system demonstrates practical applications of NLP techniques including TF-IDF vectorisation, cosine similarity, supervised machine learning classification, and dialogue management.
 
+I have also attached some images for you to look at in the repo
+
 Install dependencies:
 
 ```bash
